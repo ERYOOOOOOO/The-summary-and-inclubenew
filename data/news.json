@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:44:56.987Z",
+  "generatedAt": "2026-11-29T08:25:39.741Z",
   "itemCount": 84,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1147
+      "ms": 1352
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 683
+      "ms": 831
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2124
+      "ms": 1926
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 450
+      "ms": 569
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 281
+      "ms": 336
     },
     {
       "id": "fb-kmitl",
