@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:36:02.187Z",
+  "generatedAt": "2026-12-01T17:08:14.306Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 2855
+      "ms": 3560
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 1630
+      "ms": 1271
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2371
+      "ms": 2720
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 419
+      "ms": 487
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 442
+      "ms": 288
     },
     {
       "id": "fb-kmitl",
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "1ep9g",
+      "title": "สจล. ติดตั้งป้ายเตือนเขตสถานศึกษาและชุมชน เพิ่มมาตรการความปลอดภัยทางถนน ลดเสี่ยงอุบัติเหตุ",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%A5%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%AD%E0%B8%B8%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "#ระยะเร่งด่วน",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-01T06:55:16.000Z",
+      "cs": false
+    },
+    {
+      "id": "dpdv78",
+      "title": "สจล. ร่วมยืนสงบนิ่ง แสดงความอาลัยต่อนักศึกษาผู้ล่วงลับ พร้อมเชิญร่วมพิธีทำบุญอุทิศส่วนกุศล",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%A2%E0%B8%B7%E0%B8%99%E0%B8%AA%E0%B8%87%E0%B8%9A%E0%B8%99%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%9A-%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%97%E0%B8%B3%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%B4%E0%B8%A8%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A5",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-01T06:43:07.000Z",
+      "cs": false
+    },
     {
       "id": "1ra9zqk",
       "title": "ลานนวัตกรรมดาราศาสตร์",
@@ -223,34 +251,6 @@
       "cs": false
     },
     {
-      "id": "dx2gew",
-      "title": "จ่ายแล้วจบไม่มีจริง",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%88%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%88%E0%B8%9A%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-19T06:56:16.000Z",
-      "cs": false
-    },
-    {
-      "id": "1wo0s06",
-      "title": "รุ่นพี่ไอทีลาดกระบัง โชว์ผลงานระดับโลก ค้นพบช่องโหว่ NASA พร้อมส่งต่อความรู้สู่รุ่นน้อง",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B9%84%E0%B8%AD%E0%B8%97%E0%B8%B5%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B1%E0%B8%87-%E0%B9%82%E0%B8%8A%E0%B8%A7%E0%B9%8C%E0%B8%9C%E0%B8%A5%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%82%E0%B8%A5%E0%B8%81-%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-nasa-%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-19T03:21:53.000Z",
-      "cs": true
-    },
-    {
       "id": "1yhdc04",
       "title": "รุ่นพี่ไอทีลาดกระบัง โชว์ผลงานระดับโลก ค้นพบช่องโหว่ NASA พร้อมส่งต่อความรู้สู่รุ่นน้อง",
       "url": "https://www.it.kmitl.ac.th/th/posts/runphiaithiladokrabang-%E0%B9%82chuaphlnganradablok-khonphobchong%E0%B9%82hua-nasa-phromsongtokhwamrusurunnong",
@@ -265,9 +265,9 @@
       "cs": true
     },
     {
-      "id": "xnkfmn",
-      "title": "ณะไอที สจล. จัดอบรมหลักสูตร DGA101 รุ่นที่ 1 เสริมทักษะดิจิทัลให้บุคลากรภาครัฐ มุ่งสู่รัฐบาลดิจิทัล",
-      "url": "https://www.it.kmitl.ac.th/th/posts/naaithi-schl-chadobromhlaksutr-dga-101-runthi-1-serimthaksadichithalhaibukhlakrphakhrath-mungsurathbaldichithal",
+      "id": "1fq60bq",
+      "title": "คณะไอที สจล. จัดอบรมหลักสูตร DGA101 รุ่นที่ 1 เสริมทักษะดิจิทัลให้บุคลากรภาครัฐ มุ่งสู่รัฐบาลดิจิทัล",
+      "url": "https://www.it.kmitl.ac.th/th/posts/khnaaithi-schl-chadobromhlaksutr-dga-101-runthi-1-serimthaksadichithalhaibukhlakrphakhrath-mungsurathbaldichithal",
       "sourceId": "it-event",
       "source": "Faculty of IT (KMITL) — Event News",
       "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวกิจกรรม",
