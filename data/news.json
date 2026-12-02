@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:08:14.306Z",
+  "generatedAt": "2026-12-02T22:30:37.024Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 3560
+      "ms": 1150
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 1271
+      "ms": 919
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2720
+      "ms": 1966
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 487
+      "ms": 488
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 288
+      "ms": 504
     },
     {
       "id": "fb-kmitl",
@@ -64,7 +64,7 @@
       "kind": "manual",
       "status": "ok",
       "count": 1,
-      "ms": 1
+      "ms": 0
     }
   ],
   "items": [
@@ -1217,9 +1217,9 @@
       "cs": false
     },
     {
-      "id": "v91ziw",
-      "title": "𝗞𝗠𝗜𝗧𝗟-𝗧𝗘𝗣",
-      "url": "https://www.kmitl.ac.th/event/%F0%9D%97%9E%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%A7%F0%9D%97%9F-%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%A3",
+      "id": "13dsn4f",
+      "title": "Chumphon ARDF 2026 & Thailand University ARDF 2026",
+      "url": "https://www.kmitl.ac.th/event/chumphon-ardf-2026-thailand-university-ardf-2026",
       "sourceId": "kmitl-home",
       "source": "KMITL Official Website — Highlights",
       "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
@@ -1231,9 +1231,9 @@
       "cs": false
     },
     {
-      "id": "t3qtcw",
-      "title": "Summer School 2027 ณ University of York สหราชอาณาจักร",
-      "url": "https://www.kmitl.ac.th/event/summer-school-2027-%E0%B8%93-university-york-%E0%B8%AA%E0%B8%AB%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3",
+      "id": "v91ziw",
+      "title": "𝗞𝗠𝗜𝗧𝗟-𝗧𝗘𝗣",
+      "url": "https://www.kmitl.ac.th/event/%F0%9D%97%9E%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%A7%F0%9D%97%9F-%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%A3",
       "sourceId": "kmitl-home",
       "source": "KMITL Official Website — Highlights",
       "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
