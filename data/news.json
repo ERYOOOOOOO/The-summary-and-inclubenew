@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:30:37.024Z",
+  "generatedAt": "2026-12-04T01:51:00.688Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1150
+      "ms": 2480
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 919
+      "ms": 1059
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 1966
+      "ms": 2303
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 488
+      "ms": 563
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 504
+      "ms": 962
     },
     {
       "id": "fb-kmitl",
@@ -64,10 +64,38 @@
       "kind": "manual",
       "status": "ok",
       "count": 1,
-      "ms": 0
+      "ms": 2
     }
   ],
   "items": [
+    {
+      "id": "aiuor8",
+      "title": "รางวัลชนะเลิศ NTT DATA Digital Innovation Challenge 2026",
+      "url": "https://www.it.kmitl.ac.th/th/posts/rangualchnaloes-ntt-data-digital-innovation-challenge-2026",
+      "sourceId": "it-awards",
+      "source": "Faculty of IT (KMITL) — Awards News",
+      "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวรางวัล",
+      "kind": "website",
+      "category": "ข่าวรางวัล/ผลงาน",
+      "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_Award_%25E0%25B8%258A%25E0%25B8%2599%25E0%25B8%25B0%25E0%25B9%2580%25E0%25B8%25A5%25E0%25B8%25B4%25E0%25B8%25A8%2520NTT%2520DATA%2520Digital%2520Innovation%2520Challenge%25202026-900x600.jpg&w=750&q=75",
+      "summary": null,
+      "date": "2026-12-03T08:14:48.639Z",
+      "cs": false
+    },
+    {
+      "id": "1wqqj6p",
+      "title": "สจล.พร้อมใจแต่งชุดไทย \"แต่งไทยให้โลกเห็น\"",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B9%83%E0%B8%88%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-02T05:54:17.000Z",
+      "cs": false
+    },
     {
       "id": "1ep9g",
       "title": "สจล. ติดตั้งป้ายเตือนเขตสถานศึกษาและชุมชน เพิ่มมาตรการความปลอดภัยทางถนน ลดเสี่ยงอุบัติเหตุ",
@@ -234,20 +262,6 @@
       "image": null,
       "summary": null,
       "date": "2026-11-19T07:01:18.000Z",
-      "cs": false
-    },
-    {
-      "id": "weuuz0",
-      "title": "สจล.ต้องไม่เป็นเหยื่อ",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%A2%E0%B8%B7%E0%B9%88%E0%B8%AD",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-19T07:00:25.000Z",
       "cs": false
     },
     {
@@ -668,20 +682,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_%25E0%25B9%2581%25E0%25B8%25AA%25E0%25B8%2594%25E0%25B8%2587%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B8%25A2%25E0%25B8%25B4%25E0%25B8%2599%25E0%25B8%2594%25E0%25B8%25B5%2520%25E0%25B8%25A3%25E0%25B8%25B2%25E0%25B8%2587%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%25A5%25E0%25B8%25A3%25E0%25B8%25AD%25E0%25B8%2587%25E0%25B8%258A%25E0%25B8%2599%25E0%25B8%25B0%25E0%25B9%2580%25E0%25B8%25A5%25E0%25B8%25B4%25E0%25B8%25A8%25E0%25B8%25AD%25E0%25B8%25B1%25E0%25B8%2599%25E0%25B8%2594%25E0%25B8%25B1%25E0%25B8%259A%25201%2520%25E0%25B9%2582%25E0%25B8%2584%25E0%25B8%25A3%25E0%25B8%2587%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%2520KMITL%2520KAIZEN%2520AWARD%25202026-900x600.jpg&w=750&q=75",
       "summary": null,
       "date": "2026-09-01T03:53:03.584Z",
-      "cs": false
-    },
-    {
-      "id": "12hzd6u",
-      "title": "บุคลากรดีเด่น สายสนับสนุนวิชาการ ด้านบริหารและการจัดการดีเด่น",
-      "url": "https://www.it.kmitl.ac.th/th/posts/bukhlakrdiden-saisnabsnunuachakan-danobriharlaekanchadkandiden",
-      "sourceId": "it-awards",
-      "source": "Faculty of IT (KMITL) — Awards News",
-      "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวรางวัล",
-      "kind": "website",
-      "category": "ข่าวรางวัล/ผลงาน",
-      "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_%25E0%25B9%2581%25E0%25B8%25AA%25E0%25B8%2594%25E0%25B8%2587%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B8%25A2%25E0%25B8%25B4%25E0%25B8%2599%25E0%25B8%2594%25E0%25B8%25B5%2520%25E0%25B8%25A3%25E0%25B8%25B2%25E0%25B8%2587%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%25A5%25E0%25B8%259A%25E0%25B8%25B8%25E0%25B8%2584%25E0%25B8%2584%25E0%25B8%25A5%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588%25E0%25B9%2584%25E0%25B8%2594%25E0%25B9%2589%25E0%25B8%2597%25E0%25B8%25B3%25E0%25B8%2584%25E0%25B8%25B8%25E0%25B8%2593%25E0%25B8%259B%25E0%25B8%25A3%25E0%25B8%25B0%25E0%25B9%2582%25E0%25B8%25A2%25E0%25B8%258A%25E0%25B8%2599%25E0%25B9%258C%25E0%25B9%2581%25E0%25B8%25A5%25E0%25B8%25B0%25E0%25B8%258A%25E0%25B8%25B7%25E0%25B9%2588%25E0%25B8%25AD%25E0%25B9%2580%25E0%25B8%25AA%25E0%25B8%25B5%25E0%25B8%25A2%25E0%25B8%2587%25E0%25B9%2583%25E0%25B8%25AB%25E0%25B9%2589%25E0%25B9%2581%25E0%25B8%2581%25E0%25B9%2588%25E0%25B8%25AA%25E0%25B8%2596%25E0%25B8%25B2%25E0%25B8%259A%25E0%25B8%25B1%25E0%25B8%2599%25E0%25B8%25AF-900x600.jpg&w=750&q=75",
-      "summary": null,
-      "date": "2026-09-01T03:45:01.462Z",
       "cs": false
     },
     {
