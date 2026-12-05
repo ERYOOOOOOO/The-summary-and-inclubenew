@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:51:00.688Z",
+  "generatedAt": "2026-12-05T08:52:40.657Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 2480
+      "ms": 1931
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 1059
+      "ms": 868
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2303
+      "ms": 2556
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 563
+      "ms": 578
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 962
+      "ms": 911
     },
     {
       "id": "fb-kmitl",
@@ -64,10 +64,38 @@
       "kind": "manual",
       "status": "ok",
       "count": 1,
-      "ms": 2
+      "ms": 1
     }
   ],
   "items": [
+    {
+      "id": "1otniro",
+      "title": "รางวัล APNNS Excellent Service Award เกียรติยศระดับนานาชาติ",
+      "url": "https://www.it.kmitl.ac.th/th/posts/rangual-apnns-excellent-service-award-kiartiysradabnanachat",
+      "sourceId": "it-awards",
+      "source": "Faculty of IT (KMITL) — Awards News",
+      "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวรางวัล",
+      "kind": "website",
+      "category": "ข่าวรางวัล/ผลงาน",
+      "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_Award_APNNS%2520Excellent%2520Service%2520Award-900x600.png&w=750&q=75",
+      "summary": null,
+      "date": "2026-12-04T10:48:25.304Z",
+      "cs": false
+    },
+    {
+      "id": "96chk7",
+      "title": "TCAS1 PORTFOLIO วิศวลาดกระบัง",
+      "url": "https://www.kmitl.ac.th/article/tcas1-portfolio-%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B1%E0%B8%87",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-04T03:16:08.000Z",
+      "cs": false
+    },
     {
       "id": "aiuor8",
       "title": "รางวัลชนะเลิศ NTT DATA Digital Innovation Challenge 2026",
@@ -248,20 +276,6 @@
       "image": null,
       "summary": null,
       "date": "2026-11-21T14:24:42.000Z",
-      "cs": false
-    },
-    {
-      "id": "9u7rim",
-      "title": "กล้าพูด กล้าสู้ กล้าบอก",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%B9%E0%B8%94-%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B9%E0%B9%89-%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%9A%E0%B8%AD%E0%B8%81",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-19T07:01:18.000Z",
       "cs": false
     },
     {
@@ -669,20 +683,6 @@
       "summary": null,
       "date": "2026-09-01T04:49:21.426Z",
       "cs": true
-    },
-    {
-      "id": "1jc3r4y",
-      "title": "รางวัลรองชนะเลิศอันดับ 1 KMITL KAIZEN AWARD 2026",
-      "url": "https://www.it.kmitl.ac.th/th/posts/rangualrongchnaloesondab-1-kmitl-kaizen-award-2026",
-      "sourceId": "it-awards",
-      "source": "Faculty of IT (KMITL) — Awards News",
-      "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวรางวัล",
-      "kind": "website",
-      "category": "ข่าวรางวัล/ผลงาน",
-      "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_%25E0%25B9%2581%25E0%25B8%25AA%25E0%25B8%2594%25E0%25B8%2587%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B8%25A2%25E0%25B8%25B4%25E0%25B8%2599%25E0%25B8%2594%25E0%25B8%25B5%2520%25E0%25B8%25A3%25E0%25B8%25B2%25E0%25B8%2587%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%25A5%25E0%25B8%25A3%25E0%25B8%25AD%25E0%25B8%2587%25E0%25B8%258A%25E0%25B8%2599%25E0%25B8%25B0%25E0%25B9%2580%25E0%25B8%25A5%25E0%25B8%25B4%25E0%25B8%25A8%25E0%25B8%25AD%25E0%25B8%25B1%25E0%25B8%2599%25E0%25B8%2594%25E0%25B8%25B1%25E0%25B8%259A%25201%2520%25E0%25B9%2582%25E0%25B8%2584%25E0%25B8%25A3%25E0%25B8%2587%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%2520KMITL%2520KAIZEN%2520AWARD%25202026-900x600.jpg&w=750&q=75",
-      "summary": null,
-      "date": "2026-09-01T03:53:03.584Z",
-      "cs": false
     },
     {
       "id": "ln3tkp",
