@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:35:38.030Z",
+  "generatedAt": "2026-12-08T11:43:43.092Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1063
+      "ms": 1268
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 656
+      "ms": 920
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 1587
+      "ms": 1430
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 533
+      "ms": 466
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 526
+      "ms": 753
     },
     {
       "id": "fb-kmitl",
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "mis52o",
+      "title": "ยินดีด้วย! “ดร. ภัทรภร วัฒนาชีพ” ก้าวสู่ตำแหน่งผู้ช่วยศาสตราจารย์",
+      "url": "https://www.it.kmitl.ac.th/th/posts/yindidwy-dr-phthrphr-wathnachiph-kawsutamhaenongphuchuaisastrachary",
+      "sourceId": "it-awards",
+      "source": "Faculty of IT (KMITL) — Awards News",
+      "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวรางวัล",
+      "kind": "website",
+      "category": "ข่าวรางวัล/ผลงาน",
+      "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_Congrats_%25E0%25B8%25AD.%25E0%25B8%25A5%25E0%25B8%25B9%25E0%25B8%2581%25E0%25B8%25A8%25E0%25B8%25A3%2520%25E0%25B9%2584%25E0%25B8%2594%25E0%25B9%2589%25E0%25B8%2595%25E0%25B8%25B3%25E0%25B9%2581%25E0%25B8%25AB%25E0%25B8%2599%25E0%25B9%2588%25E0%25B8%2587%2520%25E0%25B8%259C%25E0%25B8%25A8-900x600.png&w=750&q=75",
+      "summary": null,
+      "date": "2026-12-08T09:01:05.069Z",
+      "cs": false
+    },
     {
       "id": "1otniro",
       "title": "รางวัล APNNS Excellent Service Award เกียรติยศระดับนานาชาติ",
@@ -671,20 +685,6 @@
       "cs": false
     },
     {
-      "id": "13dmr4x",
-      "title": "คณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ",
-      "url": "https://www.it.kmitl.ac.th/th/posts/khnakamkankanraksakhwammankhongplodphysaiboerhaengchat",
-      "sourceId": "it-awards",
-      "source": "Faculty of IT (KMITL) — Awards News",
-      "sourceTh": "คณะเทคโนโลยีสารสนเทศ สจล. — ข่าวรางวัล",
-      "kind": "website",
-      "category": "ข่าวรางวัล/ผลงาน",
-      "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_%25E0%25B9%2581%25E0%25B8%25AA%25E0%25B8%2594%25E0%25B8%2587%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B8%25A2%25E0%25B8%25B4%25E0%25B8%2599%25E0%25B8%2594%25E0%25B8%25B5%25E0%25B8%2581%25E0%25B8%25A3%25E0%25B8%25A3%25E0%25B8%25A1%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B8%259C%25E0%25B8%25B9%25E0%25B9%2589%25E0%25B8%2597%25E0%25B8%25A3%25E0%25B8%2587%25E0%25B8%2584%25E0%25B8%25B8%25E0%25B8%2593%25E0%25B8%25A7%25E0%25B8%25B8%25E0%25B8%2592%25E0%25B8%25B4%25E0%25B9%2583%25E0%25B8%2599%25E0%25B8%2584-900x600.jpg&w=750&q=75",
-      "summary": null,
-      "date": "2026-09-01T04:49:21.426Z",
-      "cs": true
-    },
-    {
       "id": "ln3tkp",
       "title": "Call for Papers: ICA-SYMP 2027",
       "url": "https://www.it.kmitl.ac.th/th/posts/call-for-papers-ica-symp-2027",
@@ -1245,9 +1245,9 @@
       "cs": false
     },
     {
-      "id": "exwo4n",
-      "title": "ขอเชิญร่วมพิธีทำบุญพระนิรันตราย",
-      "url": "https://www.kmitl.ac.th/event/%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%97%E0%B8%B3%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%A2",
+      "id": "sjll6z",
+      "title": "เปิดรับสมัครสอบ TOEFL ITP",
+      "url": "https://www.kmitl.ac.th/event/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B8%AA%E0%B8%AD%E0%B8%9A-toefl-itp",
       "sourceId": "kmitl-home",
       "source": "KMITL Official Website — Highlights",
       "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
