@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:43:43.092Z",
+  "generatedAt": "2026-12-09T12:27:43.320Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1268
+      "ms": 6212
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 920
+      "ms": 1724
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 1430
+      "ms": 1807
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 466
+      "ms": 493
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 753
+      "ms": 493
     },
     {
       "id": "fb-kmitl",
@@ -64,10 +64,80 @@
       "kind": "manual",
       "status": "ok",
       "count": 1,
-      "ms": 0
+      "ms": 1
     }
   ],
   "items": [
+    {
+      "id": "clfz4x",
+      "title": "สจล. เตรียมความพร้อม",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-09T07:34:59.000Z",
+      "cs": false
+    },
+    {
+      "id": "1d5gu6c",
+      "title": "ศ.ดร. กิติ์สุชาต พสุภา ได้รับรางวัล APNNS",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%A8%E0%B8%94%E0%B8%A3-%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B9%8C%E0%B8%AA%E0%B8%B8%E0%B8%8A%E0%B8%B2%E0%B8%95-%E0%B8%9E%E0%B8%AA%E0%B8%B8%E0%B8%A0%E0%B8%B2-%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5-apnns",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-09T07:30:13.000Z",
+      "cs": false
+    },
+    {
+      "id": "1vm7811",
+      "title": "Welcome Back To KMITL",
+      "url": "https://www.kmitl.ac.th/article/welcome-back-kmitl-0",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-09T06:10:47.000Z",
+      "cs": false
+    },
+    {
+      "id": "uavqxw",
+      "title": "สจล. ด่านช้างเทรล ปี 2",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%A3%E0%B8%A5-%E0%B8%9B%E0%B8%B5-2",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-09T05:59:25.000Z",
+      "cs": false
+    },
+    {
+      "id": "vlyt8p",
+      "title": "ขอเชิญร่วมถวายดอกไม้จันทน์",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-09T02:52:19.000Z",
+      "cs": false
+    },
     {
       "id": "mis52o",
       "title": "ยินดีด้วย! “ดร. ภัทรภร วัฒนาชีพ” ก้าวสู่ตำแหน่งผู้ช่วยศาสตราจารย์",
@@ -209,62 +279,6 @@
       "cs": false
     },
     {
-      "id": "1x6o62v",
-      "title": "อธิการบดี สจล. เรียกประชุมด่วน เร่งยกระดับมาตรการความปลอดภัยทางถนนรอบสถาบัน",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%94%E0%B8%B5-%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%94%E0%B9%88%E0%B8%A7%E0%B8%99-%E0%B9%80%E0%B8%A3%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%9A%E0%B8%B1%E0%B8%99",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-30T03:04:24.000Z",
-      "cs": false
-    },
-    {
-      "id": "185m3yj",
-      "title": "เจาะลึก Gemini ขุมพลัง AI สำหรับชาว KMITL (Education Plus)",
-      "url": "https://www.kmitl.ac.th/article/%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%A5%E0%B8%B6%E0%B8%81-gemini-%E0%B8%82%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87-ai-%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%A7-kmitl-education-plus",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-30T02:20:31.000Z",
-      "cs": true
-    },
-    {
-      "id": "1wp60hm",
-      "title": "นักศึกษา สจล. คว้า 2 รางวัลใหญ่ เวทีประชุมวิชาการทันตแพทยศาสตร์ระดับนานาชาติ DFCT 2026",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2-%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%84%E0%B8%A7%E0%B9%89%E0%B8%B2-2-%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-%E0%B9%80%E0%B8%A7%E0%B8%97%E0%B8%B5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%99%E0%B8%B2%E0%B8%99%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4-dfct-2026",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-27T01:26:00.000Z",
-      "cs": false
-    },
-    {
-      "id": "9wdnku",
-      "title": "สุดยอด! ทีม Initial Formula KMITL คว้ารองชนะเลิศ บนเวที Formula Student Electric China",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94-%E0%B8%97%E0%B8%B5%E0%B8%A1-initial-formula-kmitl-%E0%B8%84%E0%B8%A7%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%A8-%E0%B8%9A%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%97%E0%B8%B5-formula-student-electric-china",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-26T03:09:18.000Z",
-      "cs": false
-    },
-    {
       "id": "z9sxy1",
       "title": "จุดประกายคนรุ่นใหม่สายเทคโนโลยี! นักเรียนโรงเรียนมหิดลวิทยานุสรณ์ เยือนคณะไอทีลาดกระบัง พร้อมเปิดประสบการณ์ Data Science",
       "url": "https://www.it.kmitl.ac.th/th/posts/igniting-the-next-generation-of-technology-enthusiasts-students-from-mahidol-wittayanusorn-school-visit-school-of-information-technology-ladkrabang-for-a-data-science-experience",
@@ -277,20 +291,6 @@
       "summary": null,
       "date": "2026-11-24T10:01:49.206Z",
       "cs": true
-    },
-    {
-      "id": "11kicy5",
-      "title": "KMITL FIGHT SCAMMERS",
-      "url": "https://www.kmitl.ac.th/article/kmitl-fight-scammers-0",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-21T14:24:42.000Z",
-      "cs": false
     },
     {
       "id": "1yhdc04",
