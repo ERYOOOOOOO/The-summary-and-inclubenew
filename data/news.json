@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:21:14.420Z",
+  "generatedAt": "2026-12-19T05:59:04.298Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1099
+      "ms": 1367
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 641
+      "ms": 2581
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 1385
+      "ms": 2364
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 443
+      "ms": 518
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 449
+      "ms": 542
     },
     {
       "id": "fb-kmitl",
@@ -1217,9 +1217,9 @@
       "cs": false
     },
     {
-      "id": "13dsn4f",
-      "title": "Chumphon ARDF 2026 & Thailand University ARDF 2026",
-      "url": "https://www.kmitl.ac.th/event/chumphon-ardf-2026-thailand-university-ardf-2026",
+      "id": "4geflv",
+      "title": "English Intensive Course รุ่นที่ 22",
+      "url": "https://www.kmitl.ac.th/event/english-intensive-course-%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-22",
       "sourceId": "kmitl-home",
       "source": "KMITL Official Website — Highlights",
       "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
