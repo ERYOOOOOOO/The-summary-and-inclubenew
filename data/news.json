@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:57:56.645Z",
+  "generatedAt": "2026-12-24T07:10:54.934Z",
   "itemCount": 32,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1360
+      "ms": 2099
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 687
+      "ms": 925
     },
     {
       "id": "it-event",
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "1cdi2ll",
+      "title": "สจล. ขับเคลื่อน “พระจอมเกล้าศึกษา”",
+      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E2%80%9C%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E2%80%9D",
+      "sourceId": "kmitl-news",
+      "source": "KMITL Official Website — News",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
+      "kind": "website",
+      "category": "News",
+      "image": null,
+      "summary": null,
+      "date": "2026-12-23T08:06:15.000Z",
+      "cs": false
+    },
     {
       "id": "13tgjg9",
       "title": "สจล. จัดพิธีถวายดอกไม้จันทน์ ร่วมน้อมถวายความอาลัย",
@@ -234,20 +248,6 @@
       "image": null,
       "summary": null,
       "date": "2026-12-02T05:54:17.000Z",
-      "cs": false
-    },
-    {
-      "id": "1ep9g",
-      "title": "สจล. ติดตั้งป้ายเตือนเขตสถานศึกษาและชุมชน เพิ่มมาตรการความปลอดภัยทางถนน ลดเสี่ยงอุบัติเหตุ",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%A5%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%AD%E0%B8%B8%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "#ระยะเร่งด่วน",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-01T06:55:16.000Z",
       "cs": false
     },
     {
@@ -503,9 +503,9 @@
       "cs": false
     },
     {
-      "id": "zjepb9",
-      "title": "อภินิหารทางการเงิน",
-      "url": "https://www.kmitl.ac.th/event/%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99",
+      "id": "7w6fvg",
+      "title": "ประกวดคลิปสั้น ITA",
+      "url": "https://www.kmitl.ac.th/event/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%A7%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%AA%E0%B8%B1%E0%B9%89%E0%B8%99-ita",
       "sourceId": "kmitl-home",
       "source": "KMITL Official Website — Highlights",
       "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
