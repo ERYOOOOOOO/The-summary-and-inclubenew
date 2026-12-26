@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-25T07:29:57.573Z",
-  "itemCount": 85,
+  "generatedAt": "2026-12-26T07:03:36.496Z",
+  "itemCount": 54,
   "sources": [
     {
       "id": "kmitl-news",
       "name": "KMITL Official Website — News",
       "kind": "website",
-      "status": "ok",
-      "count": 12,
-      "ms": 2103
+      "status": "error",
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "id": "kmitl-home",
       "name": "KMITL Official Website — Highlights",
       "kind": "website",
-      "status": "ok",
-      "count": 24,
-      "ms": 975
+      "status": "error",
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 6770
+      "ms": 2362
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 3496
+      "ms": 545
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2899
+      "ms": 545
     },
     {
       "id": "fb-kmitl",
@@ -64,108 +64,10 @@
       "kind": "manual",
       "status": "ok",
       "count": 1,
-      "ms": 2
+      "ms": 1
     }
   ],
   "items": [
-    {
-      "id": "16tlm65",
-      "title": "สจล. เป็นเจ้าภาพบำเพ็ญกุศลถวายพระศพ สมเด็จพระเจ้าลูกเธอ เจ้าฟ้าพัชรกิติยาภา นเรนทิราเทพยวดี กรมพระราชสาริณีสิริพัชร มหาวัชรราชธิดา",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%9A%E0%B8%B3%E0%B9%80%E0%B8%9E%E0%B9%87%E0%B8%8D%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A5%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%9E-%E0%B8%AA%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B9%80%E0%B8%98%E0%B8%AD-%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%8A%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%A0%E0%B8%B2-%E0%B8%99%E0%B9%80%E0%B8%A3%E0%B8%99%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A2%E0%B8%A7%E0%B8%94%E0%B8%B5",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-24T02:56:48.000Z",
-      "cs": false
-    },
-    {
-      "id": "1cdi2ll",
-      "title": "สจล. ขับเคลื่อน “พระจอมเกล้าศึกษา”",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E2%80%9C%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E2%80%9D",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-23T08:06:15.000Z",
-      "cs": false
-    },
-    {
-      "id": "13tgjg9",
-      "title": "สจล. จัดพิธีถวายดอกไม้จันทน์ ร่วมน้อมถวายความอาลัย",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-0",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-17T00:43:17.000Z",
-      "cs": false
-    },
-    {
-      "id": "1j6mfal",
-      "title": "ประชาชนพร้อมใจร่วมพิธีถวายดอกไม้จันทน์ น้อมถวายความอาลัย",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B9%83%E0%B8%88%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C-%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-16T05:03:55.000Z",
-      "cs": false
-    },
-    {
-      "id": "1syc230",
-      "title": "สจล. จัดพิธีถวายดอกไม้จันทน์ ร่วมน้อมถวายความอาลัย",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-16T04:48:44.000Z",
-      "cs": false
-    },
-    {
-      "id": "13r7fge",
-      "title": "สจล. มอบรางวัลร้านค้าต้นแบบ SAN 2 รอบ ขับเคลื่อนนโยบาย K-CLEAN มุ่งสู่ความยั่งยืน",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%A1%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%81%E0%B8%9A%E0%B8%9A-san-2-%E0%B8%A3%E0%B8%AD%E0%B8%9A-%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2-k-clean-%E0%B8%A1%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Health & Living",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-15T03:02:15.000Z",
-      "cs": false
-    },
-    {
-      "id": "1yzkbib",
-      "title": "สจล.จัดพิธีรับพระราชทานเครื่องราชอิสริยาภรณ์",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%97%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B4%E0%B8%AA%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%A0%E0%B8%A3%E0%B8%93%E0%B9%8C",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-15T02:59:09.000Z",
-      "cs": false
-    },
     {
       "id": "ksbuf5",
       "title": "คณะไอที สจล. ขับเคลื่อนการเรียนรู้ดิจิทัล จัดอบรม DGA101 รุ่นที่ 2 มุ่งเพิ่มประสิทธิภาพการทำงานภาครัฐ",
@@ -179,76 +81,6 @@
       "summary": null,
       "date": "2026-12-14T07:58:00.191Z",
       "cs": true
-    },
-    {
-      "id": "clfz4x",
-      "title": "สจล. เตรียมความพร้อม",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-09T07:34:59.000Z",
-      "cs": false
-    },
-    {
-      "id": "1d5gu6c",
-      "title": "ศ.ดร. กิติ์สุชาต พสุภา ได้รับรางวัล APNNS",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%A8%E0%B8%94%E0%B8%A3-%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B9%8C%E0%B8%AA%E0%B8%B8%E0%B8%8A%E0%B8%B2%E0%B8%95-%E0%B8%9E%E0%B8%AA%E0%B8%B8%E0%B8%A0%E0%B8%B2-%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5-apnns",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-09T07:30:13.000Z",
-      "cs": false
-    },
-    {
-      "id": "1vm7811",
-      "title": "Welcome Back To KMITL",
-      "url": "https://www.kmitl.ac.th/article/welcome-back-kmitl-0",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-09T06:10:47.000Z",
-      "cs": false
-    },
-    {
-      "id": "uavqxw",
-      "title": "สจล. ด่านช้างเทรล ปี 2",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%A3%E0%B8%A5-%E0%B8%9B%E0%B8%B5-2",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-09T05:59:25.000Z",
-      "cs": false
-    },
-    {
-      "id": "vlyt8p",
-      "title": "ขอเชิญร่วมถวายดอกไม้จันทน์",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-09T02:52:19.000Z",
-      "cs": false
     },
     {
       "id": "mis52o",
@@ -276,20 +108,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1300x867px_Award_APNNS%2520Excellent%2520Service%2520Award-900x600.png&w=750&q=75",
       "summary": null,
       "date": "2026-12-04T10:48:25.304Z",
-      "cs": false
-    },
-    {
-      "id": "96chk7",
-      "title": "TCAS1 PORTFOLIO วิศวลาดกระบัง",
-      "url": "https://www.kmitl.ac.th/article/tcas1-portfolio-%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B1%E0%B8%87",
-      "sourceId": "kmitl-news",
-      "source": "KMITL Official Website — News",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ข่าว",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-12-04T03:16:08.000Z",
       "cs": false
     },
     {
@@ -360,20 +178,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2FISBBSE-2026%2520-%25201300x867px-900x600.jpg&w=750&q=75",
       "summary": null,
       "date": "2026-11-11T08:06:02.814Z",
-      "cs": false
-    },
-    {
-      "id": "mfknzg",
-      "title": "สจล. ผนึกกำลังบางจากฯ ขับเคลื่อนโครงการFarm to Fly",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%AF-%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3farm-fly",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2026-11-11T06:19:57.000Z",
       "cs": false
     },
     {
@@ -487,34 +291,6 @@
       "summary": null,
       "date": "2026-10-12T05:43:59.136Z",
       "cs": true
-    },
-    {
-      "id": "1gr7ict",
-      "title": "PIPEK ตรวจสุขภาพเบื้องต้นได้ทุกวัน ไม่ต้องเจาะเลือด",
-      "url": "https://www.kmitl.ac.th/article/pipek-%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%80%E0%B8%9A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%A7%E0%B8%B1%E0%B8%99-%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Research",
-      "image": null,
-      "summary": null,
-      "date": "2026-10-06T10:15:18.000Z",
-      "cs": false
-    },
-    {
-      "id": "yb6gpq",
-      "title": "7 Inspirations",
-      "url": "https://www.kmitl.ac.th/article/7-inspirations-0",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Health & Living",
-      "image": null,
-      "summary": null,
-      "date": "2026-10-06T09:00:45.000Z",
-      "cs": false
     },
     {
       "id": "17kjn7t",
@@ -825,20 +601,6 @@
       "cs": true
     },
     {
-      "id": "1kgmjfw",
-      "title": "สจล. ด่านช้างเทรล",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%A3%E0%B8%A5",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2025-12-09T03:42:51.000Z",
-      "cs": false
-    },
-    {
       "id": "52k0l",
       "title": "📣 Special Talk Invitation",
       "url": "https://www.it.kmitl.ac.th/th/posts/special-talk-invitation",
@@ -865,62 +627,6 @@
       "summary": null,
       "date": "2025-07-30T09:56:24.411Z",
       "cs": true
-    },
-    {
-      "id": "ft2qis",
-      "title": "สจล. เปิดนโยบาย K-CLEAN สร้างมาตรฐานโรงอาหาร",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2-k-clean-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2025-06-16T07:42:47.000Z",
-      "cs": false
-    },
-    {
-      "id": "nq0thq",
-      "title": "การสนับสนุนและร่วมส่งเสริมการขับเคลื่อน KMITL SMART CITY",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%99%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-kmitl-smart-city",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Building & Grounds",
-      "image": null,
-      "summary": null,
-      "date": "2025-04-28T07:12:26.000Z",
-      "cs": false
-    },
-    {
-      "id": "99pmts",
-      "title": "เปิดรับสมัคร 𝐁𝐞𝐲𝐨𝐧𝐝 𝐆𝐫𝐞𝐞𝐧 𝐀𝐈 𝐟𝐨𝐫 𝐚 𝐓𝐡𝐫𝐢𝐯𝐢𝐧𝐠 𝐅𝐮𝐭𝐮𝐫𝐞 𝐏𝐢𝐭𝐜𝐡 𝐂𝐨𝐦𝐩𝐞𝐭𝐢𝐭𝐢𝐨𝐧 𝟐𝟎𝟐𝟓",
-      "url": "https://www.kmitl.ac.th/article/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3-%F0%9D%90%81%F0%9D%90%9E%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%9D-%F0%9D%90%86%F0%9D%90%AB%F0%9D%90%9E%F0%9D%90%9E%F0%9D%90%A7-%F0%9D%90%80%F0%9D%90%88-%F0%9D%90%9F%F0%9D%90%A8%F0%9D%90%AB-%F0%9D%90%9A-%F0%9D%90%93%F0%9D%90%A1%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%85%F0%9D%90%AE%F0%9D%90%AD%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%9E-%F0%9D%90%8F%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9C%F0%9D%90%A1-%F0%9D%90%82%F0%9D%90%A8%F0%9D%90%A6%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-%F0%9D%9F%90%F0%9D%9F%8E%F0%9D%9F%90%F0%9D%9F%93",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Energy",
-      "image": null,
-      "summary": null,
-      "date": "2025-03-20T03:42:17.000Z",
-      "cs": false
-    },
-    {
-      "id": "19kzkwd",
-      "title": "เครื่องผลิตออกซิเจนกำลังสูงแบบเคลื่อนที่",
-      "url": "https://www.kmitl.ac.th/article/%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%B4%E0%B8%95%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B8%B4%E0%B9%80%E0%B8%88%E0%B8%99%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Research",
-      "image": null,
-      "summary": null,
-      "date": "2025-01-27T05:44:17.000Z",
-      "cs": false
     },
     {
       "id": "l91q4",
@@ -1007,20 +713,6 @@
       "cs": false
     },
     {
-      "id": "1hilqrv",
-      "title": "สจล.คิดค้นนวัตกรรม AI \"เค-เวจจี้ สกรีน\" เครื่องตรวจจับสารพิษตกค้างในผักผลไม้แบบพกพา",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%88%E0%B8%A5%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1-ai-%E0%B9%80%E0%B8%84-%E0%B9%80%E0%B8%A7%E0%B8%88%E0%B8%88%E0%B8%B5%E0%B9%89-%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99-%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%A9%E0%B8%95%E0%B8%81%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%83%E0%B8%99%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%9C%E0%B8%A5%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "News",
-      "image": null,
-      "summary": null,
-      "date": "2024-01-26T04:32:25.000Z",
-      "cs": true
-    },
-    {
       "id": "1ns0hci",
       "title": "Invitation to attend a special talk",
       "url": "https://www.it.kmitl.ac.th/th/posts/invitation-to-attend-a-special-talk",
@@ -1032,34 +724,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F14254-cover-1-900x600.jpg&w=750&q=75",
       "summary": null,
       "date": "2023-01-13T03:26:12.000Z",
-      "cs": false
-    },
-    {
-      "id": "16c53ao",
-      "title": "KLLC",
-      "url": "https://www.kmitl.ac.th/article/kllc",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Life in KMITL",
-      "image": null,
-      "summary": null,
-      "date": "2022-12-26T08:51:14.000Z",
-      "cs": false
-    },
-    {
-      "id": "1urp44s",
-      "title": "KDMC",
-      "url": "https://www.kmitl.ac.th/article/kdmc-0",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Life in KMITL",
-      "image": null,
-      "summary": null,
-      "date": "2022-12-26T05:45:26.000Z",
       "cs": false
     },
     {
@@ -1088,62 +752,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F12991-cover-900x600.jpg&w=750&q=75",
       "summary": null,
       "date": "2022-02-11T08:05:05.000Z",
-      "cs": false
-    },
-    {
-      "id": "6z6g1h",
-      "title": "หลักสูตรการศึกษา",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Life in KMITL",
-      "image": null,
-      "summary": null,
-      "date": "2021-08-19T05:50:31.000Z",
-      "cs": false
-    },
-    {
-      "id": "g5mfpk",
-      "title": "สหกิจศึกษา",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%AA%E0%B8%AB%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Life in KMITL",
-      "image": null,
-      "summary": null,
-      "date": "2021-08-19T05:48:50.000Z",
-      "cs": false
-    },
-    {
-      "id": "yxdkyi",
-      "title": "งานบริการนักศึกษา",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Life in KMITL",
-      "image": null,
-      "summary": null,
-      "date": "2021-08-19T05:42:28.000Z",
-      "cs": false
-    },
-    {
-      "id": "cbsy79",
-      "title": "ทุนการศึกษา",
-      "url": "https://www.kmitl.ac.th/article/%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": "Life in KMITL",
-      "image": null,
-      "summary": null,
-      "date": "2021-08-19T05:40:47.000Z",
       "cs": false
     },
     {
@@ -1214,48 +822,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1763-cover-900x480.jpg&w=750&q=75",
       "summary": null,
       "date": "2018-01-05T07:11:03.000Z",
-      "cs": false
-    },
-    {
-      "id": "5gdrfe",
-      "title": "Lifebrary สู่ชุมชน ครั้งที่ 3",
-      "url": "https://www.kmitl.ac.th/event/lifebrary-%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99-%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88-3",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": null,
-      "image": null,
-      "summary": null,
-      "date": null,
-      "cs": false
-    },
-    {
-      "id": "7w6fvg",
-      "title": "ประกวดคลิปสั้น ITA",
-      "url": "https://www.kmitl.ac.th/event/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%A7%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%AA%E0%B8%B1%E0%B9%89%E0%B8%99-ita",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": null,
-      "image": null,
-      "summary": null,
-      "date": null,
-      "cs": false
-    },
-    {
-      "id": "bds5wg",
-      "title": "เปิดมุมมองใหม่สู่โลกธุรกิจอวกาศ!",
-      "url": "https://www.kmitl.ac.th/event/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%A1%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%AD%E0%B8%A7%E0%B8%81%E0%B8%B2%E0%B8%A8",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": null,
-      "image": null,
-      "summary": null,
-      "date": null,
       "cs": false
     }
   ]
