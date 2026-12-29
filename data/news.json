@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:51:57.383Z",
+  "generatedAt": "2026-12-29T07:57:19.024Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 780
+      "ms": 1661
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 925
+      "ms": 1281
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 1735
+      "ms": 2480
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 499
+      "ms": 566
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 496
+      "ms": 568
     },
     {
       "id": "fb-kmitl",
@@ -1217,9 +1217,9 @@
       "cs": false
     },
     {
-      "id": "5gdrfe",
-      "title": "Lifebrary สู่ชุมชน ครั้งที่ 3",
-      "url": "https://www.kmitl.ac.th/event/lifebrary-%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99-%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88-3",
+      "id": "4geflv",
+      "title": "English Intensive Course รุ่นที่ 22",
+      "url": "https://www.kmitl.ac.th/event/english-intensive-course-%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-22",
       "sourceId": "kmitl-home",
       "source": "KMITL Official Website — Highlights",
       "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
