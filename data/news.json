@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:57:28.456Z",
+  "generatedAt": "2027-01-02T07:36:31.240Z",
   "itemCount": 85,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "kind": "website",
       "status": "ok",
       "count": 12,
-      "ms": 1343
+      "ms": 864
     },
     {
       "id": "kmitl-home",
@@ -16,7 +16,7 @@
       "kind": "website",
       "status": "ok",
       "count": 24,
-      "ms": 828
+      "ms": 2077
     },
     {
       "id": "it-event",
@@ -24,7 +24,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 5989
+      "ms": 2532
     },
     {
       "id": "it-research",
@@ -32,7 +32,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2661
+      "ms": 565
     },
     {
       "id": "it-awards",
@@ -40,7 +40,7 @@
       "kind": "website",
       "status": "ok",
       "count": 18,
-      "ms": 2553
+      "ms": 606
     },
     {
       "id": "fb-kmitl",
@@ -64,7 +64,7 @@
       "kind": "manual",
       "status": "ok",
       "count": 1,
-      "ms": 0
+      "ms": 1
     }
   ],
   "items": [
@@ -923,6 +923,20 @@
       "cs": false
     },
     {
+      "id": "18rvlg",
+      "title": "SDGs 17 ข้อ",
+      "url": "https://www.kmitl.ac.th/article/sdgs-17-%E0%B8%82%E0%B9%89%E0%B8%AD",
+      "sourceId": "kmitl-home",
+      "source": "KMITL Official Website — Highlights",
+      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
+      "kind": "website",
+      "category": "SDG",
+      "image": null,
+      "summary": null,
+      "date": "2025-01-27T03:57:37.000Z",
+      "cs": false
+    },
+    {
       "id": "l91q4",
       "title": "ขอเชิญเข้าร่วม Workshop การสร้างภาพด้วยปัญญาประดิษฐ์",
       "url": "https://www.it.kmitl.ac.th/th/posts/%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1-workshop-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2",
@@ -1214,20 +1228,6 @@
       "image": "https://www.it.kmitl.ac.th/_next/image?url=https%3A%2F%2Fs3.www.it.kmitl.co%2Fwwwitkmitl%2F1763-cover-900x480.jpg&w=750&q=75",
       "summary": null,
       "date": "2018-01-05T07:11:03.000Z",
-      "cs": false
-    },
-    {
-      "id": "4geflv",
-      "title": "English Intensive Course รุ่นที่ 22",
-      "url": "https://www.kmitl.ac.th/event/english-intensive-course-%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-22",
-      "sourceId": "kmitl-home",
-      "source": "KMITL Official Website — Highlights",
-      "sourceTh": "เว็บไซต์ทางการ สจล. — ไฮไลต์",
-      "kind": "website",
-      "category": null,
-      "image": null,
-      "summary": null,
-      "date": null,
       "cs": false
     },
     {
